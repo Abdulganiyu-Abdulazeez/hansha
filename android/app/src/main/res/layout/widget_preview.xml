@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/card_bg">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="18dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Qur'an" android:textColor="@color/green_light"
+            android:textSize="11sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:layout_marginTop="6dp" android:gravity="center_vertical" android:fontFamily="serif"
+            android:text="Indeed, with hardship comes ease." android:textColor="@color/card_text" android:textSize="18sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="end"
+            android:text="— Ash-Sharh 94:6" android:textColor="@color/card_soft" android:textSize="12sp"
+            android:textStyle="italic" />
+    </LinearLayout>
+</FrameLayout>

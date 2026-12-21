@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hansha</string>
+    <string name="widget_name">Reflection card</string>
+    <string name="widget_description">A verse, ayah, quote or adage that changes every 2 minutes</string>
+    <string name="widget_empty">Open Hansha to choose your reflections</string>
+    <string name="tagline">A quiet word on your home screen, renewed every two minutes.</string>
+    <string name="section_sources">What to show</string>
+    <string name="opt_bible">Bible verses</string>
+    <string name="opt_bible_sub">World English Bible</string>
+    <string name="opt_quran">Qur\'an ayat</string>
+    <string name="opt_quran_sub">Saheeh International translation</string>
+    <string name="opt_quotes">Quotes</string>
+    <string name="opt_quotes_sub">Thinkers, writers and leaders</string>
+    <string name="opt_adages">Adages &amp; proverbs</string>
+    <string name="opt_adages_sub">Wisdom from around the world</string>
+    <string name="opt_arabic">Show Arabic text with ayat</string>
+    <string name="btn_pin">Add card to home screen</string>
+    <string name="btn_refresh">Fetch new reflections</string>
+    <string name="need_one">Pick at least one kind of reflection</string>
+    <string name="syncing">Fetching new reflections…</string>
+    <string name="sync_failed">Couldn\'t reach the internet. Showing saved reflections.</string>
+    <string name="not_synced">Not synced yet</string>
+    <string name="synced">%1$d reflections · updated %2$s</string>
+    <string name="pin_manual">Long-press your home screen, tap Widgets, then drag Hansha onto it.</string>
+        <string name="mode_one">Only one</string>
+    <string name="mode_all">All</string>
+    <string name="mode_custom">Custom</string>
+    <string name="mode_one_hint">Show a single kind of reflection.</string>
+    <string name="mode_all_hint">Mix Bible verses, ayat, quotes and adages.</string>
+    <string name="mode_custom_hint">Pick any combination.</string>
+    <string name="now_showing">On your home screen now</string>
+    <string name="next_in">Next in %1$s</string>
+    <string name="btn_pin_done">Card is on your home screen</string>
+    <string name="already_pinned">The card is already on your home screen. Long-press it to resize or move it.</string>
+    <string name="just_now">just now</string>
+</resources>

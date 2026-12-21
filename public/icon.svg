@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <!-- Hansha: a quotation mark and its reflection on still water -->
+  <rect width="108" height="108" rx="28" fill="#000"/>
+  <g transform="translate(54 54) scale(.8) translate(-54 -71.2)">
+    <g fill="#fff">
+      <path d="M33 48a9 9 0 1 1 18 0c0 9-5 15.5-13 18.5l-2-3.4c4.6-2.2 7.2-5.4 7.8-9.3A9 9 0 0 1 33 48z"/>
+      <path d="M57 48a9 9 0 1 1 18 0c0 9-5 15.5-13 18.5l-2-3.4c4.6-2.2 7.2-5.4 7.8-9.3A9 9 0 0 1 57 48z"/>
+    </g>
+    <rect x="28" y="70" width="52" height="2.4" rx="1.2" fill="#7fb79a"/>
+    <g fill="#7fb79a" opacity=".5" transform="translate(0 142.4) scale(1 -1)">
+      <path d="M33 48a9 9 0 1 1 18 0c0 9-5 15.5-13 18.5l-2-3.4c4.6-2.2 7.2-5.4 7.8-9.3A9 9 0 0 1 33 48z"/>
+      <path d="M57 48a9 9 0 1 1 18 0c0 9-5 15.5-13 18.5l-2-3.4c4.6-2.2 7.2-5.4 7.8-9.3A9 9 0 0 1 57 48z"/>
+    </g>
+  </g>
+</svg>

@@ -138,7 +138,7 @@ onBeforeUnmount(() => {
 <div class="wrap">
   <nav aria-label="Main">
     <a class="brand" href="#">
-      <svg viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" rx="28" fill="#000"/><path fill="#7fb79a" d="M54 28a15 15 0 1 0 11 26 12 12 0 1 1-11-26z"/><path fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round" d="M30 70q12-6 24 0 12-6 24 0v11q-12-6-24 0-12-6-24 0z"/></svg>
+      <img src="/icon.svg" alt="" width="28" height="28">
       Hansha
     </a>
     <ul>
